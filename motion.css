@@ -1,0 +1,4 @@
+/* The original site’s scroll progress idea, adapted for the consolidated layout. */
+.reading-progress{display:none;position:fixed;inset:0 0 auto;height:3px;z-index:8;pointer-events:none;background:#77a864;transform:scaleX(0);transform-origin:left}
+.reading-progress.active{display:block}
+@media(prefers-reduced-motion:reduce){.reading-progress.active{display:none}}

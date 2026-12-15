@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Verdant Cloud builds AI workflows for small businesses and teaches hands-on agent engineering with AWS, RAG, and human approval.">
+<meta name="theme-color" content="#112e26">
+<title>Verdant Cloud | AI Automation & Agent Training</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="motion.css"><script defer src="app.js"></script><script defer src="motion.js"></script>
+</head>
+<body>
+<div class="reading-progress" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell header">
+  <a class="brand" href="#" aria-label="Verdant Cloud home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M6 24C7 13 14 7 26 6c-1 12-7 19-18 19M8 24l11-11M16 16v6M16 16h-5"/></svg></span> Verdant<span>Cloud</span></a>
+  <nav aria-label="Main navigation"><a href="#work">Solutions</a><a href="#training">Training</a><a href="#demo">Workflow demo</a><a href="#process">How it works</a></nav>
+  <a class="button button-outline header-cta" href="#brief">Start a brief <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+<section class="hero shell" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <p class="eyebrow"><i></i> AI AUTOMATION & HANDS-ON TRAINING</p>
+    <h1 id="hero-title">Less busywork.<br><em>More control.</em></h1>
+    <p class="intro">Get help automating work your team repeats, or learn to build the same kind of AI workflows yourself. Keep people in charge of important decisions.</p>
+    <div class="actions"><a class="button button-primary" href="#work">Automate my business <span aria-hidden="true">↗</span></a><a class="button button-outline" href="#training">Learn to build agents <span aria-hidden="true">↓</span></a></div>
+  </div>
+  <div class="hero-board" aria-label="Example workflow: request, draft, human approval">
+    <div class="board-bar"><span><i></i> WORKFLOW SNAPSHOT</span><span>01 / APPROVALS</span></div>
+    <p class="board-label">SAMPLE REQUEST</p><p class="board-question">“Can I order a replacement monitor?”</p>
+    <ol class="board-flow">
+       <li><span class="glyph mint" aria-hidden="true">01</span><span><strong>Request received</strong><small>Starts in Slack</small></span></li>
+       <li><span class="glyph violet" aria-hidden="true">02</span><span><strong>Details prepared</strong><small>Request routed to the right person</small></span></li>
+       <li><span class="glyph apricot" aria-hidden="true">03</span><span><strong>A person decides</strong><small>Nothing is ordered automatically</small></span></li>
+    </ol>
+    <div class="board-foot"><span class="sprout"><img src="assets/sprout.webp" alt="" width="30" height="25"> ILLUSTRATIVE FLOW</span><span><i></i> HUMAN APPROVAL</span></div>
+  </div>
+</section>
+<section id="work" class="section shell" aria-labelledby="work-title">
+  <div class="section-head"><div><p class="eyebrow"><i></i> FOR SMALL BUSINESS TEAMS</p><h2 id="work-title">Start with the task<br>your team repeats.</h2></div><p>Pick one workflow you can show from start to finish. Keep the tools that already work for you.</p></div>
+  <div class="solutions">
+    <article><span class="glyph mint" aria-hidden="true">01</span><h3>Find support answers</h3><p>Ask in Slack and get a response backed by approved runbooks or resolved tickets.</p><a href="#demo" class="card-link" data-demo="support">Explore support <span aria-hidden="true">↗</span></a></article>
+    <article><span class="glyph violet" aria-hidden="true">02</span><h3>Route team requests</h3><p>Send a purchase or equipment request to the right approver and report the decision back in Slack.</p><a href="#demo" class="card-link" data-demo="requests">Explore requests <span aria-hidden="true">↗</span></a></article>
+    <article><span class="glyph apricot" aria-hidden="true">03</span><h3>Review Jira changes</h3><p>Draft a ticket update for a person to review before anything changes in Jira.</p><a href="#demo" class="card-link" data-demo="jira">Explore Jira review <span aria-hidden="true">↗</span></a></article>
+  </div>
+<a class="button button-primary path-cta" href="#brief" data-brief="business">Draft a business inquiry <span aria-hidden="true">↗</span></a>
+</section>
+<section id="demo" class="section demo-section" aria-labelledby="demo-title">
+  <div class="shell demo-grid">
+    <div><p class="eyebrow"><i></i> TRY A WORKFLOW</p><h2 id="demo-title" tabindex="-1">Follow one request.</h2><p>Choose an example to see what the software does and where your team stays in control.</p>
+    <div id="scenario-controls" class="scenario-controls" aria-label="Choose an example" hidden>
+      <button type="button" data-select="support" aria-pressed="true" aria-controls="scenario">Support answers</button>
+      <button type="button" data-select="requests" aria-pressed="false" aria-controls="scenario">Team requests</button>
+      <button type="button" data-select="jira" aria-pressed="false" aria-controls="scenario">Jira review</button>
+    </div>
+    </div>
+    <div id="scenario" class="scenario" aria-live="polite" aria-atomic="true">
+      <p class="stamp">ILLUSTRATIVE EXAMPLE · NO LIVE INTEGRATION</p>
+      <h3 id="scenario-title">Find the last known fix</h3>
+      <p id="scenario-question">“Why didn’t the approval alert arrive?”</p>
+      <ol id="scenario-steps"><li>Someone asks in Slack.</li><li>The assistant searches approved support material.</li><li>Slack shows a suggested fix and its source.</li></ol>
+    </div>
+  </div>
+</section>
+<section id="training" class="section training-section" aria-labelledby="training-title">
+  <div class="shell">
+   <div class="training-intro">
+    <div><p class="eyebrow"><i></i> FOR LEARNERS AND TEAMS</p><h2 id="training-title">Learn by building<br>one real workflow.</h2><p>Start with a useful request, trace it through the system, then build and test the pieces yourself. Choose a starting point based on what you already know.</p></div>
+    <aside class="lab-board" aria-label="Example training exercise"><p class="stamp">EXAMPLE HANDS-ON LAB</p><h3>Ask. Retrieve. Review.</h3><p>Build a support assistant that finds a source, answers in Slack, and asks a person before changing anything.</p><span class="lab-tag">SYNTHETIC PRACTICE DATA</span></aside>
+   </div>
+   <ol class="training-tracks">
+    <li><span class="glyph mint">01</span><h3>Agent foundations</h3><p>Follow a single request through the model, its tools, and the harness that runs the workflow.</p><button class="card-link training-pick" type="button" data-track="Agent foundations" hidden>Ask about foundations <span aria-hidden="true">↗</span></button></li>
+    <li><span class="glyph violet">02</span><h3>RAG and tool connections</h3><p>Get a cited answer from a small knowledge base. See where a direct API or MCP tool fits.</p><button class="card-link training-pick" type="button" data-track="RAG and tool connections" hidden>Ask about RAG and tools <span aria-hidden="true">↗</span></button></li>
+    <li><span class="glyph apricot">03</span><h3>Build and test on AWS</h3><p>Trace an event-driven workflow, keep access narrow, and test a human approval before a write.</p><button class="card-link training-pick" type="button" data-track="Build and test on AWS" hidden>Ask about AWS labs <span aria-hidden="true">↗</span></button></li>
+   </ol>
+   <a class="button button-primary path-cta" href="#brief" data-brief="training">Draft a training inquiry <span aria-hidden="true">↗</span></a>
+  </div>
+</section>
+<section id="process" class="section shell" aria-labelledby="process-title">
+  <p class="eyebrow"><i></i> HOW IT WORKS</p><h2 id="process-title">One small build at a time.</h2>
+  <ol class="process"><li><span>01</span><h3>Map the task</h3><p>Identify who starts it, which tools are involved, and what “done” looks like.</p></li><li><span>02</span><h3>Build a sample</h3><p>Try the flow with dummy data and decide where a person needs to step in.</p></li><li><span>03</span><h3>Test before rollout</h3><p>Check permissions, expected results, and what happens when a tool fails.</p></li></ol>
+</section>
+<section id="brief" class="section brief-section" aria-labelledby="brief-title">
+ <div class="shell brief-grid">
+   <div><p class="eyebrow"><i></i> START AN INQUIRY</p><h2 id="brief-title">Tell me what you want to build.</h2><p>Choose business automation or training, then describe what you’d like to get done.</p><p class="note">This preview creates a draft you can copy. It does not send or store inquiries. Use examples, not passwords or private records.</p></div>
+   <div class="form-panel">
+    <noscript><p>Enable JavaScript to build a local draft.</p></noscript>
+    <form id="brief-form" hidden>
+     <label for="inquiry-type">I’m interested in</label>
+     <select id="inquiry-type" name="type">
+       <option value="business">Business automation</option>
+       <option value="training">Hands-on training</option>
+     </select>
+     <label for="task" id="task-label">What task repeats?</label><textarea id="task" name="task" rows="3" maxlength="600" required placeholder="e.g. Equipment requests get lost in Slack"></textarea>
+     <label for="tools"><span id="tools-label" class="field-name">Which tools are involved?</span> <span>(optional)</span></label><input id="tools" name="tools" maxlength="140" placeholder="e.g. Slack and Airtable">
+     <label for="outcome" id="outcome-label">What should happen instead?</label><textarea id="outcome" name="outcome" rows="3" maxlength="600" required placeholder="e.g. Route the request to a manager and post the decision"></textarea>
+     <button class="button button-primary" type="submit">Create a brief draft <span aria-hidden="true">↗</span></button>
+    </form>
+    <section id="draft-panel" class="draft" hidden aria-labelledby="draft-title">
+     <h3 id="draft-title" tabindex="-1">Your draft</h3><label for="draft">Preview or edit this text before copying.</label><textarea id="draft" rows="8" aria-describedby="draft-notice"></textarea><p id="draft-notice">Nothing has been sent.</p><button type="button" id="copy" class="button button-outline">Copy brief</button><p id="copy-status" class="note" role="status"></p>
+    </section>
+   </div>
+ </div>
+</section>
+</main>
+<footer class="shell footer"><a class="brand" href="#">Verdant<span>Cloud</span></a><p>AI automation for small businesses. Hands-on training for builders.</p><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>
