@@ -20,7 +20,7 @@
   <div class="hero-copy">
     <p class="eyebrow"><i></i> AI AUTOMATION & HANDS-ON TRAINING</p>
     <h1 id="hero-title">Less busywork.<br><em>More control.</em></h1>
-    <p class="intro">Get help automating work your team repeats, or learn to build the same kind of AI workflows yourself. Keep people in charge of important decisions.</p>
+    <p class="intro">Automate the work your team repeats, or learn to build the same AI workflows yourself. People stay in charge of the decisions.</p>
     <div class="actions"><a class="button button-primary" href="#work">Automate my business <span aria-hidden="true">↗</span></a><a class="button button-outline" href="#training">Learn to build agents <span aria-hidden="true">↓</span></a></div>
   </div>
   <div class="hero-board" aria-label="Example workflow: request, draft, human approval">
@@ -57,6 +57,16 @@
       <h3 id="scenario-title">Find the last known fix</h3>
       <p id="scenario-question">“Why didn’t the approval alert arrive?”</p>
       <ol id="scenario-steps"><li>Someone asks in Slack.</li><li>The assistant searches approved support material.</li><li>Slack shows a suggested fix and its source.</li></ol>
+      <div class="demo-actions">
+        <button class="button button-primary" type="button" id="run-scenario" aria-controls="scenario-result" aria-expanded="false" hidden>Run this example <span aria-hidden="true">→</span></button>
+        <span class="demo-safe" id="demo-safe" hidden><i aria-hidden="true"></i> Sample data only</span>
+      </div>
+      <div class="scenario-result" id="scenario-result" data-tone="support" hidden>
+        <div class="result-meta"><span id="result-channel"></span><span id="result-state"></span></div>
+        <h4 id="result-heading"></h4>
+        <p id="result-body"></p>
+        <p class="result-source" id="result-source"></p>
+      </div>
     </div>
   </div>
 </section>

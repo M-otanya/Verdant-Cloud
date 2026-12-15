@@ -18,8 +18,52 @@ const scenarios = Object.freeze({
   }
 });
 
+const demoSample = Object.freeze({
+  support: {
+    channel:'Slack · #helpdesk', state:'Answer ready', title:'Check the bot’s channel access',
+    body:'The sample runbook says to confirm the approval bot can post in the destination channel, then retry a test alert.',
+    source:'Sample source: RB-17 · Approval alert runbook'
+  },
+  requests: {
+    channel:'Slack · #team-requests', state:'Manager approved', title:'Replacement monitor approved',
+    body:'The request was routed to a manager and the requester was notified. The team still places the order.',
+    source:'Sample request: REQ-104 · No purchase placed'
+  },
+  jira: {
+    channel:'Jira · DEMO-24', state:'Awaiting approval', title:'Proposed change: Medium → High',
+    body:'The demo request describes a blocked workflow. An authorized reviewer can accept or decline the proposed priority.',
+    source:'Sample draft only · Jira has not been updated'
+  }
+});
+const runDemo = document.querySelector('#run-scenario');
+const sampleResult = document.querySelector('#scenario-result');
+const demoSafe = document.querySelector('#demo-safe');
+const resultFields = {
+  channel:document.querySelector('#result-channel'), state:document.querySelector('#result-state'),
+  title:document.querySelector('#result-heading'), body:document.querySelector('#result-body'),
+  source:document.querySelector('#result-source')
+};
+let activeSample = 'support';
+runDemo.hidden = false;
+demoSafe.hidden = false;
+runDemo.addEventListener('click', () => {
+  const sample = demoSample[activeSample];
+  for (const key of Object.keys(resultFields)) resultFields[key].textContent = sample[key];
+  sampleResult.dataset.tone = activeSample;
+  sampleResult.hidden = false;
+  runDemo.setAttribute('aria-expanded','true');
+  sampleResult.classList.remove('result-reveal');
+  requestAnimationFrame(() => {
+    if (!sampleResult.hidden) sampleResult.classList.add('result-reveal');
+  });
+});
+
 function setScenario(key) {
-  const example = Object.hasOwn(scenarios, key) ? scenarios[key] : scenarios.support;
+  activeSample = Object.hasOwn(scenarios, key) ? key : 'support';
+  sampleResult.hidden = true;
+  sampleResult.classList.remove('result-reveal');
+  runDemo.setAttribute('aria-expanded','false');
+  const example = scenarios[activeSample];
   document.querySelector('#scenario-title').textContent = example.title;
   document.querySelector('#scenario-question').textContent = example.question;
   const items = example.steps.map((step) => {
@@ -29,7 +73,7 @@ function setScenario(key) {
   });
   document.querySelector('#scenario-steps').replaceChildren(...items);
   document.querySelectorAll('[data-select]').forEach((control) => {
-    control.setAttribute('aria-pressed', String(control.dataset.select === key));
+    control.setAttribute('aria-pressed', String(control.dataset.select === activeSample));
   });
 }
 
